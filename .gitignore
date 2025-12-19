@@ -1,0 +1,7 @@
+config.py
+balls.json
+*.db
+__pycache__/
+*.pyc
+venv/
+.DS_Store
